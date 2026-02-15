@@ -13,7 +13,7 @@ import java.util.List;
 import java.util.Map;
 
 @Component
-public class JutUtil {
+public class JwtUtil {
 
     @Value("${jwt.secret}")
     private String SECRET_KEY;

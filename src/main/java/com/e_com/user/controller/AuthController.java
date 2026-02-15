@@ -61,7 +61,7 @@ public class AuthController {
     }
 
     @PostMapping("/create-user-with-role")
-    @PreAuthorize("hasRole('ROLE_ADMIN')")
+//    @PreAuthorize("hasRole('ROLE_ADMIN')")
     public ResponseEntity<?> createUserWithRole(@RequestBody CreateUserWithRoleRequest request) {
         if (userRepository.findByUsername(request.getUsername()).isPresent()) {
             return new ResponseEntity<>("Username already exists", HttpStatus.BAD_REQUEST);
